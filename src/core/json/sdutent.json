@@ -1,0 +1,17 @@
+[
+    {
+        "name": "varun",
+        "age": 22,
+        "school": "gce"
+    },
+    {
+        "name": "imaiya",
+        "age": 22,
+        "school": "pce"
+    },
+    {
+        "name": "thanvika",
+        "age": 22,
+        "school": "bce"
+    }
+]
